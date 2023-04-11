@@ -9,6 +9,7 @@ Applicaations:
 2. managing requests on a single shared resource such as CPU scheduling ans disc scheduling
 3. handing website traffic
 4. routers and switches in neworking
+5. whatsapp messages
 
 Inplemented using: arrays, dynamic arrays, linked lists
 
