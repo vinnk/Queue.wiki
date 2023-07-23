@@ -1,2 +1,3 @@
 -> Queueusing LinkedList
 -> Stack using queue
+-> Queue using stack
