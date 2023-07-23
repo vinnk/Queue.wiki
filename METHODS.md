@@ -1,5 +1,5 @@
-- enqueue , add, offer
-- dequeue, remove, poll
+- enqueue , add(throws exception), offer
+- dequeue, remove(throws exception), poll
 - peek, element
 - getfrount
 - getrear
